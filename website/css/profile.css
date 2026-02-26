@@ -1,0 +1,204 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    a:active, a:hover, a{
+    text-decoration: none;
+    color: #416899;
+}
+}
+.main{
+    background-color: rgb(239, 239, 239); 
+    font-size: 14pt;  
+}
+@media (prefers-color-scheme: dark) {
+    .main{
+        background-color: rgb(18, 18, 18);
+    font-size: 14pt;
+    color: rgb(220, 220, 220);
+    }
+
+/*шапка*/
+.head_contanier{
+    flex-direction: row;
+    display: flex;
+    padding: 12px;
+    background-color: rgb(0, 137, 191);
+    font-size: 24px;
+}
+
+.head_contanier_item2{
+    margin:10px;
+}
+
+.head_contanier_item{
+    margin:10px;
+    height: 50px;
+    width: 50px;
+    background-color: aliceblue;
+    border-radius: 10px;
+    color: rgb(240, 240, 240);
+    padding: 5px;
+    align-items: center;
+    justify-content: center;
+}
+
+.head_contanier_item img {
+    width: auto; 
+    height: 50px;
+    max-height: 100%;
+    max-width: 100%;
+    object-fit: contain;
+    border-radius: 0;
+
+}
+
+.searching{
+    margin:10px;
+    color: rgb(240, 240, 240);
+}
+/*Основной блок*/
+/*блок регистрации*/
+
+.main_contanier{
+    margin: 10px;
+    padding: 20px;
+    background-color: rgb(25, 25, 30);
+    border-radius: 20px;
+    }
+.main_head_contanier{
+    background-color: rgb(35, 35, 45);
+    border-radius: 10px;
+    margin: 10px;
+    padding: 10px;
+}
+.main_cell_container{
+    background-color: rgb(35, 35, 45);
+    border-radius: 10px;
+    margin: 10px;
+    margin-right: 20px;
+    padding: 15px;
+}
+/*таблица*/
+table{
+    width: 100%;
+    padding: 5px;
+    margin: 5px;
+    border-collapse: collapse;
+}
+
+td{
+    margin: 5px;
+    padding: 5px;
+    border: 1px solid rgb(60, 60, 70);
+}
+tr {
+    margin: 5px;
+    padding: 5px;
+    border: 1px solid rgb(60, 60, 70);
+}
+
+.button{
+
+    height: 50px;
+    background-color: rgb(40, 40, 50);
+    margin: 20px;
+    border: none;
+    padding: 0px;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    width: 200px;
+    transition: all;
+    margin-bottom: 1px;
+    color: aliceblue;
+    height: 60px;
+    font-size: 14pt;
+}
+}
+@media (prefers-color-scheme: light) {
+    .main{
+        background-color: rgb(239, 239, 239);
+        color: rgb(0, 0, 0);
+        a:active, a:hover, a{
+        text-decoration: none;
+        color: #243470;
+        }
+    }
+
+/*шапка*/
+.head_contanier{
+    flex-direction: row;
+    display: flex;
+    padding: 12px;
+    background-color: rgb(0, 137, 191);
+}
+
+.head_contanier_item{
+    margin:10px;
+    color: aliceblue;
+}
+
+.head_contanier_item2{
+    margin:10px;
+}
+
+/*Основной блок*/
+/*блок регистрации*/
+
+.main_contanier{
+    margin: 10px;
+    padding: 20px;
+    background-color: rgb(223, 223, 223);
+    border-radius: 20px;
+    }
+.main_head_contanier{
+    background-color: aliceblue;
+    border-radius: 10px;
+    margin: 10px;
+    padding: 10px;
+}
+.main_cell_container{
+    background-color: aliceblue ;
+    border-radius: 10px;
+    margin: 10px;
+    margin-right: 20px;
+    padding: 15px;
+}
+/*таблица*/
+table{
+    width: 100%;
+    padding: 5px;
+    margin: 5px;
+    border-collapse: collapse;
+}
+
+td{
+    margin: 5px;
+    padding: 5px;
+    border: 1px solid rgb(0, 137, 191);
+}
+tr {
+    margin: 5px;
+    padding: 5px;
+    border: 1px solid rgb(0, 137, 191);
+}
+
+.button{
+
+    height: 50px;
+    background-color: rgb(0, 137, 191);
+    margin: 20px;
+    border: none;
+    padding: 0px;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    width: 200px;
+    transition: all;
+    margin-bottom: 1px;
+    color: aliceblue;
+    height: 60px;
+    font-size: 14pt;
+}
+}

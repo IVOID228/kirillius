@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог мероприятий и панель</title>
+    <link rel="stylesheet" type="text/css" href="css/catalog.css">
+</head>
+<body class="main">
+    <!--шапка сайта-->
+    <header>
+    <nav class="head_contanier">
+        <div class="head_contanier_item"><img src="{{ url_for('static', filename='логотип.png') }}" alt="Логотип"></div>
+        <div class="searching"><form action="/search" method="get">
+            <input type="text" name="query" placeholder="Поиск...">
+            <button type="submit">Искать</button>
+        </form>
+        </div>
+        <div class="head_contanier_item2"><a href="/profile">Личный кабинет</a></div>
+        <div class="head_contanier_item2"><a href="/login">Войти</a></div>
+    </nav>
+</header>
+    
+    <div class="main_container">
+        <h1>Каталог мероприятий</h1>
+        <div class="events-grid">
+            {% for event in events %}
+            <div class="event-card">
+                {% if event.status == 'active' %}
+                    <div class="event-status status-active">Активно</div>
+                {% elif event.status == 'ended' %}
+                    <div class="event-status status-ended">Завершено</div>
+                {% elif event.status == 'canceled' %}
+                    <div class="event-status status-canceled">Отменено</div>
+                {% endif %}
+                <div class="event-title">{{ event.catalog_name }}</div>
+                <div class="event-date">{{ event.date_str }}</div>
+                <div class="event-location">{{ event.location }}</div>
+                <div class="event-participants">Участников: {{ event.participants }}</div>
+                <div class="event-description">
+                    {{ event.description[:100] }}{% if event.description|length > 100 %}...{% endif %}
+                </div>
+            </div>
+            {% else %}
+            <p>Нет мероприятий</p>
+            {% endfor %}
+        </div>
+    </div>
+</body>
+</html>

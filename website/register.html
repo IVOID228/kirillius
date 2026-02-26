@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Регистрация</title>
+    <link rel="stylesheet" type="text/css" href="css/register.css">
+</head>
+<body class="main">
+    <header>
+        <nav class="head_contanier">
+            <div class="head_contanier_item"><img src="{{ url_for('static', filename='логотип.png') }}" alt="Логотип"></div>
+            <div class="searching">
+                <form action="/search" method="get">
+                    <input type="text" name="query" placeholder="Поиск...">
+                    <button type="submit">Искать</button>
+                </form>
+            </div>
+            <div class="head_contanier_item2"><a href="/profile">Личный кабинет</a></div>
+            <div class="head_contanier_item2"><a href="/login">Войти</a></div>
+        </nav>
+    </header>
+    
+    <div class="registration">
+        <form action="/register/add" method="POST" class="registration_block">
+            <div class="registration_cell">
+                <label class="label_box">Email</label>
+                <input class="input_box" type="email" name="email" required>
+            </div>
+            <div class="registration_cell">
+                <label class="label_box">Имя</label>
+                <input class="input_box" type="text" name="name" required>
+            </div>
+            <div class="registration_cell">
+                <label class="label_box">Фамилия</label>
+                <input class="input_box" type="text" name="surname" required>
+            </div>
+            <div class="registration_cell">
+                <label class="label_box">Дата рождения</label>
+                <input class="input_box" type="date" name="birth_date">
+            </div>
+            <div class="registration_cell">
+                <label class="label_box">Номер телефона</label>
+                <input class="input_box" type="tel" name="phone" placeholder="+7(XXX) XXX-XX-XX">
+            </div>
+            <div class="registration_cell">
+                <label class="label_box">Пароль</label>
+                <input class="input_box" type="password" name="password" required>
+            </div>
+            <div class="registration_cell">
+                <label class="label_box">Подтверждение пароля</label>
+                <input class="input_box" type="password" name="password_confirm" required>
+            </div>
+            <div class="registration_chek">
+                <label class="label_box">Согласие на обработку данных</label>
+                <input class="chek" type="checkbox" required>
+            </div>
+            <div class="registration_button">
+                <button class="button" type="submit">Зарегистрироваться</button>
+            </div>
+        </form>
+    </div>
+</body>
+</html>

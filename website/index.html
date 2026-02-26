@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='index.css') }}">
+    <title>Главная страница</title>
+    <script>
+        function scrollcontainer(direction) {
+            const slides = document.querySelector('.slides');
+            const slideWidth = document.querySelector('.slide1').offsetWidth + 
+                               parseInt(window.getComputedStyle(slides).gap);
+            
+            if (direction === 'next') {
+                slides.scrollLeft += slideWidth;
+            } else {
+                slides.scrollLeft -= slideWidth;
+            }
+        }
+    </script>
+</head>
+<body class="main">
+<header>
+    <nav class="head_contanier">
+        <div class="head_contanier_item"><img src="{{ url_for('static', filename='логотип.png') }}" alt="Логотип"></div>
+        <div class="searching"><form action="/search" method="get">
+            <input type="text" name="query" placeholder="Поиск...">
+            <button type="submit">Искать</button>
+        </form>
+        </div>
+        <div class="head_contanier_item2"><a href="/profile">Личный кабинет</a></div>
+        <div class="head_contanier_item2"><a href="/login">Войти</a></div>
+    </nav>
+</header>
+<div class="carousel-container">
+        <a class="prew" onclick="scrollcontainer('prev')" target="_self">&#8592;</a>
+        <a class="next" onclick="scrollcontainer('next')" target="_self">&#8594;</a>
+        <div class="slides">
+            <div class="slide1">
+                <div class="slide_heading"><h3>Заголовок1</h3></div>
+                <div class="slide_text"><p>ТекстТекстТекстТекстТекстТекстТекстТекстТекстТекстТекстТекст</p></div>
+                <div class="slide_link"><a href="" target="_self">Подробнее</a></div>
+            </div>
+            <div class="slide2">
+                <div class="slide_heading"><h3>Заголовок2</h3></div>
+                <div class="slide_text"><p>ТекстТекстТекстТекстТекстТекстТекстТекстТекстТекстТекстТекст</p></div>
+                <div class="slide_link"><a href="" target="_self">Подробнее</a></div>
+            </div>
+            <div class="slide3">
+                <div class="slide_heading"><h3>Заголовок3</h3></div>
+                <div class="slide_text"><p>ТекстТекстТекстТекстТекстТекстТекстТекстТекстТекстТекстТекст</p></div>
+                <div class="slide_link"><a href="" target="_self">Подробнее</a></div>
+            </div>
+        </div>
+    </div>
+        <div class="infograf">
+            <div class="pillar1">
+                <h4>Межкультурный диалог</h4>
+                <p>ТекстТекстТекстТекстТекстТекстТекстТекстТекстТекстТекстТекст</p>
+            </div>
+            <div class="pillar2">
+                <h4>Образовательные проекты</h4>
+                <p>ТекстТекстТекстТекстТекстТекстТекстТекстТекстТекстТекстТекст</p>
+            </div>
+            <div class="pillar3">
+                <h4>Сохранение традений</h4>
+                <p>ТекстТекстТекстТекстТекстТекстТекстТекстТекстТекстТекстТекст</p>
+            </div>
+            <div class="pillar4">
+                <h4>Международное сотрудничество</h4>
+                <p>ТекстТекстТекстТекстТекстТекстТекстТекстТекстТекстТекстТекст</p>
+            </div>
+        </div>
+        <div class="popular_places">
+            <h1>Популярные мероприятия</h1>
+            <div class="popular_card1">
+            <h2>Мероприятие 1</h2>
+            <img src="{{ url_for('static', filename='изображение1.jpg') }}" alt="Логотип"/>
+            <p>Дата</p>
+            <p>Реигон</p>
+            <p>Кол-во участников</p>
+            <button></button>
+            </div>
+            <div class="popular_card2">
+            <h2>Мероприятие 2</h2>
+            <img src="{{ url_for('static', filename='Изображение2.webp') }}" alt="Логотип"/>
+            <p>Дата</p>
+            <p>Реигон</p>
+            <p>Кол-во участников</p>
+            <button></button>
+            </div>
+            <div class="popular_card3">
+            <h2>Мероприятие 3</h2>
+            <img src="{{ url_for('static', filename='Изображение2.webp') }}"alt="Логотип"/>
+            <p>Дата</p>
+            <p>Реигон</p>
+            <p>Кол-во участников</p>
+            <button></button>
+            </div>
+            <div class="popular_card4">
+            <h2>Мероприятие 4</h2>
+            <img src="{{ url_for('static', filename='изображение1.jpg') }}"alt="Логотип"/>
+            <p>Дата</p>
+            <p>Реигон</p>
+            <p>Кол-во участников</p>
+            <button></button>
+            </div>
+            <div class="popular_card5">
+            <h2>Мероприятие 5</h2>
+            <img src="{{ url_for('static', filename='изображение1.jpg') }}"alt="Логотип"/>
+            <p>Дата</p>
+            <p>Реигон</p>
+            <p>Кол-во участников</p>
+            <button></button>
+            </div>
+        </div>
+        <div class="our_partners">
+            <p>Наши партнеры</p>
+            <a href=""></a>
+            <a href=""></a>
+            <a href=""></a>
+        </div>
+    </div>
+<footer>
+    <div class="foot">
+        <div><p>Телефон (8-800-555-19-91)</p></div>
+        <div><p>e-mail: edinstvo@rf.gov.ru</p></div>
+        <div><a href="">Партнерам</a></div>
+        <div><a href="">О нас</a></div>
+        <div><a href="">Контакты</a></div>
+        <div>
+            <p>Навигация</p>
+            <div>
+
+            </div>
+            <div>
+                
+            </div>
+            <div>
+                
+            </div>
+            <div>
+                
+            </div>
+            <div>
+                
+            </div>
+        </div>
+        <p>Все права защищенны &#169;</p>
+    </div>
+</footer>
+</body>
+</html>

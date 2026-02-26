@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Личный кабинет</title>
+    <link rel="stylesheet" href="css/profile.css">
+</head>
+</head>
+<body class="main">
+    <header>
+    <nav class="head_contanier">
+        <div class="head_contanier_item"><img src="{{ url_for('static', filename='логотип.png') }}" alt="Логотип"></div>
+        <div class="searching"><form action="/search" method="get">
+            <input type="text" name="query" placeholder="Поиск...">
+            <button type="submit">Искать</button>
+        </form>
+        </div>
+        <div class="head_contanier_item2"><a href="/profile">Личный кабинет</a></div>
+        <div class="head_contanier_item2"><a href="/login">Войти</a></div>
+    </nav>
+</header>
+    <div class="main_contanier">
+        <div>
+            <div class="main_head_contanier"><h1>Личный кабинет</h1></div>
+            <div class="main_cell_container">
+                <h3>Информация о пользователе</h3>
+                <div>
+                    <p>Email</p>
+                    <p>Фамилия</p>
+                    <p>Имя</p>
+                    <p>Дата рождения</p>
+                    <p>Номер телефона</p>
+                </div>
+            </div>
+            <div class="main_cell_container">
+                <h3>Участие в мероприятиях</h3>
+                    <table class="table_container">
+                    <tr class="string_table">
+                        <td class="cell_table">
+                            Дата
+                        </td>
+                        <td class="cell_table">
+                            Название мероприятия
+                        </td>
+                        <td class="cell_table">
+                            Статус
+                        </td>
+                        <td class="cell_table">
+                            Сертификат
+                        </td>
+                    </tr>
+                    <tr class="string_table">
+                        <td>
+                            o
+                        </td>
+                        <td>
+                            о
+                        </td>
+                        <td>
+                            о
+                        </td>
+                        <td>
+                            о
+                        </td>
+                    </tr>
+                    <tr class="string_table">
+                        <td>
+                            o
+                        </td>
+                        <td>
+                            о
+                        </td>
+                        <td>
+                            о
+                        </td>
+                        <td>
+                            о
+                        </td>
+                    </tr>
+                    <tr class="string_table">
+                        <td>
+                            o
+                        </td>
+                        <td>
+                            о
+                        </td>
+                        <td>
+                            о
+                        </td>
+                        <td>
+                            о
+                        </td>
+                    </tr>
+                    </table>
+            </div>
+            <div class="main_cell_container">
+                <h3>Настройки профиля</h3>
+                <div>
+                    <div><button class="button" type="button">Смена пароля</div>
+                    <div><button class="button" type="button">Переключить тему</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

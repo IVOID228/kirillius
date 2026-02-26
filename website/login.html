@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Страница входа</title>
+    <link rel="stylesheet" type="text/css" href="css/login.css">
+</head>
+<body class="main">
+    <!--шапка сайта-->
+    <header>
+    <nav class="head_contanier">
+        <div class="head_contanier_item"><img src="{{ url_for('static', filename='логотип.png') }}" alt="Логотип"></div>
+        <div class="searching"><form action="/search" method="get">
+            <input type="text" name="query" placeholder="Поиск...">
+            <button type="submit">Искать</button>
+        </form>
+        </div>
+        <div class="head_contanier_item2"><a href="/profile">Личный кабинет</a></div>
+        <div class="head_contanier_item2"><a href="/register">Зарегестрироваться</a></div>
+    </nav>
+</header>
+    <!-- контейнер с регистрацией-->
+    <div class="registration">
+            <div class="registration_block">
+                <div class="registration_cell">
+                    <label class="label_box">Email</label>
+                    <input class="input_box" type="email" placeholder="Введите ваш email">
+                </div>
+                <div class="registration_cell">
+                    <label class="label_box">Пароль</label>
+                    <input class="input_box" type="password" placeholder="Пароль">
+                </div>
+                <div class="registration_button"><button class="button" type="button">Войти</div>
+                <div class="registration_cell2"><a href="">Востановление пароля</a></div>
+                <div class="registration_button"><button class="button" type="button">Войти через Госуслуги</div>
+            </div>
+    </div>
+</body>
+</html>
